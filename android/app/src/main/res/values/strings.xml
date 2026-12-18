@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Block Puzzle Blast</string>
+    <string name="title_activity_main">Block Puzzle Blast</string>
+    <string name="package_name">com.siteliv.gameblockblast</string>
+    <string name="custom_url_scheme">com.siteliv.gameblockblast</string>
+    <string name="admob_app_id">ca-app-pub-5421710927039459~5525086854</string>
+</resources>
